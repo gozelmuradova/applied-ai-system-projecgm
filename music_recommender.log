@@ -1,0 +1,31 @@
+2026-05-03 21:04:43,772 [INFO] src.recommender — Loaded 10 songs from 'data/songs.csv'.
+2026-05-03 21:04:43,775 [INFO] src.retriever — MusicRetriever indexed 10 songs.
+2026-05-03 21:04:54,597 [INFO] src.chat — User query: 'somehting chill for late night studying'
+2026-05-03 21:04:54,602 [INFO] src.retriever — Query 'somehting chill for late night studying' → top match: 'Night Drive Loop' (sim=0.175)
+2026-05-03 21:04:54,602 [INFO] src.chat — Retrieved 10 candidates for query: 'somehting chill for late night studying'
+2026-05-03 21:04:54,604 [INFO] src.chat — Extracted prefs from query: {'mood': 'chill', 'energy': 0.38, 'valence': 0.6, 'danceability': 0.6}
+2026-05-03 21:05:14,374 [INFO] src.chat — User query: 'something upbeat'
+2026-05-03 21:05:14,377 [INFO] src.retriever — Query 'something upbeat' → top match: 'Sunrise City' (sim=0.000)
+2026-05-03 21:05:14,377 [INFO] src.chat — Retrieved 10 candidates for query: 'something upbeat'
+2026-05-03 21:05:14,377 [INFO] src.chat — Extracted prefs from query: {'mood': 'happy', 'energy': 0.55, 'valence': 0.6, 'danceability': 0.6}
+2026-05-03 21:06:32,374 [INFO] src.recommender — Loaded 20 songs from 'data/songs.csv'.
+2026-05-03 21:06:32,376 [INFO] src.retriever — MusicRetriever indexed 20 songs.
+2026-05-03 21:06:38,962 [INFO] src.chat — User query: 'somethign to dance'
+2026-05-03 21:06:38,964 [INFO] src.retriever — Query 'somethign to dance' → top match: 'Sunrise City' (sim=0.000)
+2026-05-03 21:06:38,964 [INFO] src.chat — Retrieved 10 candidates for query: 'somethign to dance'
+2026-05-03 21:06:38,967 [INFO] src.chat — Extracted prefs from query: {'energy': 0.55, 'valence': 0.6, 'danceability': 0.6}
+2026-05-03 21:08:41,102 [INFO] src.recommender — Loaded 20 songs from 'data/songs.csv'.
+2026-05-03 21:08:41,106 [INFO] src.retriever — MusicRetriever indexed 20 songs.
+2026-05-03 21:08:43,026 [INFO] src.chat — User query: 'dance'
+2026-05-03 21:08:43,030 [INFO] src.retriever — Query 'dance' → top match: 'Sunrise City' (sim=0.000)
+2026-05-03 21:08:43,030 [INFO] src.chat — Retrieved 10 candidates for query: 'dance'
+2026-05-03 21:08:43,033 [INFO] src.chat — Extracted prefs from query: {'mood': 'euphoric', 'energy': 0.8, 'danceability': 0.9, 'valence': 0.6}
+2026-05-03 21:08:43,033 [INFO] src.chat — Query confidence: 0.42 (top score 2.73 / 6.5)
+2026-05-03 21:22:37,975 [INFO] src.recommender — Loaded 20 songs from 'data/songs.csv'.
+2026-05-03 21:23:39,289 [INFO] src.recommender — Loaded 20 songs from 'data/songs.csv'.
+2026-05-03 21:23:39,293 [INFO] src.retriever — MusicRetriever indexed 20 songs.
+2026-05-03 21:23:45,522 [INFO] src.chat — User query: 'upbeat latin beats'
+2026-05-03 21:23:45,527 [INFO] src.retriever — Query 'upbeat latin beats' → top match: 'Carnival Lights' (sim=0.232)
+2026-05-03 21:23:45,527 [INFO] src.chat — Retrieved 10 candidates for query: 'upbeat latin beats'
+2026-05-03 21:23:45,529 [INFO] src.chat — Extracted prefs from query: {'mood': 'happy', 'genre': 'latin', 'danceability': 0.9, 'energy': 0.55, 'valence': 0.6}
+2026-05-03 21:23:45,529 [INFO] src.chat — Query confidence: 0.66 (top score 4.30 / 6.5)
